@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react"
 import { Link } from "react-router-dom"
+import pigleft from "../assets/pigleft.png"
+import pigright from "../assets/pigright.png"
 
 export default function Home() {
     const [movies, setMovies] = useState<any[]>([])
@@ -89,7 +91,11 @@ export default function Home() {
                         }
                         className="text-3xl"
                     >
-                        ←
+                    <img
+                        src={pigleft}
+                        alt="<-"
+                        className="nav-arrow"
+                    />
                     </button>
 
                     <button
@@ -100,7 +106,11 @@ export default function Home() {
                         }
                         className="text-3xl"
                     >
-                        →
+                    <img
+                        src={pigright}
+                        alt="<-"
+                        className="nav-arrow"
+                    />
                     </button>
 
                 </div>
