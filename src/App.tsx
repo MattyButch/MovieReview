@@ -11,21 +11,32 @@ return (
         <>
             <header>
                 <Link to="/">
-                {/* Link to home */}
-                <img
-                    src={logo}
-                    alt="Truffle Pig Movies"
-                    className="site-logo"
-                />
+                    <img
+                        src={logo}
+                        alt="Truffle Pig Movies"
+                        className="site-logo"
+                    />
                 </Link>
-                <h1>Truffle Pig Movies</h1>
 
+                <div>
+                    <h1 style={{ fontFamily: "Aboreto" }}>
+                        Truffle Pig
+                    </h1>
+
+                    <p className="mt-1 text-sm">
+                        We sort through trash to find you treasure.
+                    </p>
+                </div>
             </header>
 
             <main>
+                <Home />
+
                 <Routes>
-                    <Route path="/" element={<Home />} />
-                    <Route path="/movies/:id" element={<MovieDetail />} />
+                    <Route
+                        path="/movies/:id"
+                        element={<MovieDetail />}
+                    />
                 </Routes>
             </main>
 

@@ -15,6 +15,11 @@
     flex-direction: column;
 }
 
+@font-face {
+    font-family: "Aboreto";
+    src: url("./assets/fonts/Aboreto-Regular.ttf") format("truetype");
+}
+
 body {
     margin: 0;
     background-color: white;
@@ -56,3 +61,4 @@ main {
     padding: 1rem;
     flex: 1;
 }
+
